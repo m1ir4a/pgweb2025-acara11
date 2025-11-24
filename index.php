@@ -166,7 +166,7 @@ legendRight.onAdd = function (map) {
   div.innerHTML += "<h4 style='font-size:12px'>Data Kecamatan</h4>";
 
   div.innerHTML +=
-    '<img width="130" src="http://localhost:8080/geoserver/pgweb/wms?' +
+    '<img width="50" src="http://localhost:8080/geoserver/pgweb/wms?' +
     'REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&LAYER=pgweb:penduduk_sleman" />';
 
   return div;
